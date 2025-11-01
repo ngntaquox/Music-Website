@@ -1,0 +1,136 @@
+/* ===== NAVBAR ===== */
+.navbar {
+    /*display: flex;*/
+    align-items: center;
+    justify-content: space-between;
+    background-color: #040404;
+    padding: 0 20px;
+    height: 60px;
+    /* chiều cao navbar */
+    color: #fff;
+    /*position: fixed;*/
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    height: 60px;
+}
+
+/* Phần trái navbar (logo + search) */
+.navbar-left {
+    display: flex;
+    align-items: center;
+}
+
+/* Logo */
+.navbar-logo {
+    width: 32px;
+    height: 32px;
+    margin-right: 20px;
+}
+
+/* Ô tìm kiếm */
+.navbar-search {
+    background-color: #121212;
+    border: none;
+    outline: none;
+    border-radius: 26px;
+    padding: 8px 36px;
+    color: #fff;
+    width: 450px;
+    /* độ rộng search */
+    height: 40px;
+    background-image: url('img/search.png');
+    /* đường dẫn tới icon search */
+    background-repeat: no-repeat;
+    background-size: 20px 20px;
+    /* kích thước icon */
+    background-position: 10px center;
+    /* vị trí icon bên trái */
+}
+
+.noti-button img {
+    width: 24px;
+    height: 24px;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+/* Khối thông báo */
+.noti-box {
+    position: relative;
+}
+
+.noti-content {
+    display: none;
+    position: absolute;
+    top: 30px;
+    right: 0;
+    width: 350px;
+    background: #BCBAB9;
+    padding: 10px;
+    font-style: italic;
+    font-size: 14px;
+    border-radius: 10px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+/* Khi checkbox được bật => hiện thông báo */
+#notiToggle:checked+label+.noti-box .noti-content {
+    display: block;
+}
+
+.icon-button img {
+    width: 30px;
+    height: 30px;
+    margin-right: 20px;
+    margin-left: 450px;
+}
+
+.account-button img {
+    width: 30px;
+    height: 30px;
+    margin-right: 20px;
+}
+
+/* Phần phải navbar (liên kết + nút) */
+.navbar-right {
+    display: flex;
+    align-items: center;
+}
+
+/* Liên kết ở navbar phải */
+.navbar-link {
+    color: #b3b3b3;
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.navbar-link:hover {
+    color: #fff;
+}
+
+/* Đường phân cách dọc */
+.navbar-divider {
+    width: 1px;
+    height: 20px;
+    background-color: #b3b3b3;
+    margin: 0 10px;
+}
+
+/* Nút Log in */
+.navbar-btn {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    border-radius: 16px;
+    padding: 8px 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.navbar-btn:hover {
+    background-color: #f0f0f0;
+}

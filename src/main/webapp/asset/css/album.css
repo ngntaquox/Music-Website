@@ -1,0 +1,230 @@
+/* styles.css */
+
+/* --- Reset một chút cơ bản --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.add-button {
+    background-color: #1DB954;
+    color: #1C1C1C;
+    border: none;
+    border-radius: 24px;
+    padding: 10px 20px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.add-button:hover {
+    background-color: #32CD32 !important;
+    color: #1C1C1C ;
+}
+
+.add-button:focus {
+    box-shadow: 0 0 0 2px rgba(50, 205, 50, 0.4); /* đậm theo LimeGreen */
+    outline: none;
+    background-color: #32CD32 !important;
+}
+/* Dropdown hiện đại */
+.modern-dropdown {
+    border: none;
+    border-radius: 12px;
+    padding: 8px 0;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.modern-dropdown .dropdown-item {
+    color: #1C1C1C;
+    padding: 10px 20px;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease;
+}
+
+.modern-dropdown .dropdown-item:hover {
+    background-color: #32CD32 !important;
+    color: #1C1C1C !important;
+}
+
+h2 {
+    color: white;
+}
+.table {
+    background-color: transparent;
+}
+.table th,
+.table td {
+    color: white;
+}
+/* Áp dụng lớp phủ màu tối và trong suốt cho bảng */
+.popular-tracks table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    background-color: rgba(0, 0, 0, 0.3) !important; /* bảng trong suốt nhẹ */
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    backdrop-filter: blur(4px) !important;
+    -webkit-backdrop-filter: blur(4px) !important;
+    color: white !important;
+}
+
+/* Header của bảng */
+.popular-tracks th {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    color: #F8F8FF !important;
+    font-weight: bold !important;
+    padding: 12px 16px !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Dòng dữ liệu */
+.popular-tracks td {
+    padding: 12px 16px !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+    color: #1C1C1C !important;
+    background-color: #F8F8FF!important;
+}
+
+/* Nút chỉnh sửa / xoá nếu dùng */
+.popular-tracks .btn {
+    font-size: 0.9rem !important;
+    border-radius: 8px !important;
+}
+
+.popular-tracks .btn-primary {
+    background-color: transparent !important;
+    border: 1px solid #4da3ff !important;
+    color: #4da3ff !important;
+}
+
+.popular-tracks .btn-danger {
+    background-color: transparent !important;
+    border: 1px solid #ff4d4d !important;
+    color: #ff4d4d !important;
+}
+
+.glass-background {
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(0, 0, 0, 0.80) 40%,
+        rgba(0, 0, 0, 0.85) 100%
+        );
+    padding-top: 40px;
+    padding-bottom: 40px;
+    color: white;
+}
+
+
+/* --- Banner --- */
+.artist-banner {
+    position: relative;
+    height: 300px;
+    /* bạn muốn cao bao nhiêu */
+    color: #fff;
+    display: flex;
+    align-items: flex-end;
+    padding: 20px;
+}
+
+.artist-banner .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    /* lớp đen mờ để chữ nổi bật */
+}
+
+.banner-content {
+    position: relative;
+    /* để nằm trên overlay */
+    z-index: 1;
+}
+
+.verified {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+}
+
+.artist-name {
+    font-size: 3rem;
+    margin: 4px 0;
+}
+
+.monthly-listeners {
+    font-size: 1rem;
+    opacity: 0.8;
+}
+
+div.button-add {
+    padding-top: 2%;
+    margin-right: 5%;
+    margin-bottom: -1%
+}
+
+/* --- Popular Tracks --- */
+.popular-tracks {
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.popular-tracks h2 {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+    color: white;
+}
+
+.popular-tracks table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.popular-tracks th,
+.popular-tracks td {
+    text-align: left;
+    padding: 8px 12px;
+    border-bottom: 1px solid #ddd;
+    color: white;
+}
+
+.popular-tracks th {
+    font-weight: 600;
+    color: #555;
+}
+
+
+.album-carousel {
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;     /* Firefox */
+    -ms-overflow-style: none;  /* IE 10+ */
+    scroll-behavior: smooth;
+    cursor: grab;              /* con trỏ tay */
+}
+.album-carousel::-webkit-scrollbar {
+    display: none;             /* Chrome/Safari */
+}
+.album-carousel.grabbing {
+    cursor: grabbing;          /* khi kéo */
+}
+.album-carousel .card {
+    display: inline-block;
+    margin-right: 1rem;
+    width: 180px;
+    max-width: 180px;
+    overflow: hidden;
+}
+.album-carousel .card img {
+    object-fit: cover;
+    height: 180px;
+}
+
+.card-title {
+    font-size: 0.9rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}

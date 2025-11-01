@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.about-header {
+    background-color: #222;
+    color: white;
+    padding: 40px 20px;
+    /* text-align: center; Bỏ cũng được vì ta dùng flex để căn giữa */
+}
+
+.team-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.team-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.team-member {
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
+    /* Thêm các dòng sau */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 360px; /* hoặc height: 300px; nếu bạn muốn các khung đều cao bằng nhau */
+}
+
+.team-member img {
+    width: 100%;
+    height: 180px; /* cố định chiều cao */
+    object-fit: cover; /* cắt ảnh sao cho vừa khung mà không méo */
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Đẩy link xuống dưới */
+.team-member a {
+    margin-top: auto;
+    text-decoration: none;
+    color: #1877f2;
+}
+
+.footer {
+    background-color: #222;
+    color: white;
+    padding: 35px;
+    text-align: center;
+}

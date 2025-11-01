@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>About Us</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <!-- Bootstrap + Font Awesome -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+        <style>
+            body {
+                background-color: #121212;
+                color: #ffffff;
+                font-family: 'Segoe UI', sans-serif;
+            }
+
+            .about-header {
+                background: linear-gradient(90deg, #1f1f1f, #2c2c2c);
+                padding: 20px 0;
+                border-bottom: 1px solid #444;
+            }
+
+            .about-header h1 {
+                font-size: 2.5rem;
+                color: #ffffff;
+            }
+
+            .about-header img {
+                height: 50px;
+                margin-right: 15px;
+            }
+
+            .team-section {
+                padding: 60px 20px;
+                text-align: center;
+            }
+
+            .team-section h2 {
+                font-size: 2rem;
+                margin-bottom: 40px;
+                color: #00bcd4;
+            }
+
+            .team-grid {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 30px;
+            }
+
+            .team-member {
+                background-color: #1e1e1e;
+                border-radius: 12px;
+                padding: 20px;
+                width: 220px;
+                text-align: center;
+                transition: transform 0.3s, box-shadow 0.3s;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            }
+
+            .team-member:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+            }
+
+            .team-member img {
+                width: 100%;
+                height: 220px;
+                object-fit: cover;
+                border-radius: 10px;
+                margin-bottom: 15px;
+            }
+
+            .team-member h3 {
+                margin-bottom: 10px;
+                font-size: 1.1rem;
+                color: #fff;
+            }
+
+            .team-member a {
+                color: #00bcd4;
+                font-size: 0.95rem;
+            }
+
+            .team-member a:hover {
+                text-decoration: underline;
+            }
+
+            .footer {
+                padding: 20px 0;
+                text-align: center;
+                border-top: 1px solid #444;
+                margin-top: 60px;
+                color: #aaa;
+            }
+        </style>
+    </head>
+
+    <body>
+        <!-- Header -->
+        <header class="about-header d-flex justify-content-center align-items-center">
+         
+            <h1 class="m-0">About Us</h1>
+        </header>
+
+        <!-- Team Section -->
+        <section class="team-section">
+            <h2>Meet Our Team - Group 4</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="img/MONO.jpg" alt="Nguyen Trung Kien">
+                    <h3>Nguyen Trung Kien</h3>
+                    <a href="https://www.facebook.com/trung.kien.341969" target="_blank">
+                        <i class="fab fa-facebook-f me-1"></i> Trung Kien
+                    </a>
+                </div>
+
+                <div class="team-member">
+                    <img src="img/SOOBIN.jpg" alt="Nguyen Tan Quoc">
+                    <h3>Nguyen Tan Quoc</h3>
+                    <a href="https://www.facebook.com/nguyen.tan.quoc.879617" target="_blank">
+                        <i class="fab fa-facebook-f me-1"></i> Nguyễn Tấn Quốc
+                    </a>
+                </div>
+
+                <div class="team-member">
+                    <img src="img/TOCTIEN.jpg" alt="Le Viet Anh">
+                    <h3>Le Viet Anh</h3>
+                    <a href="https://www.facebook.com/viet.anh.le.660091" target="_blank">
+                        <i class="fab fa-facebook-f me-1"></i> Việt Anh Lê
+                    </a>
+                </div>
+
+                <div class="team-member">
+                    <img src="img/Tlinh.png" alt="Nguyen Viet Dan Quynh">
+                    <h3>Nguyen Viet Dan Quynh</h3>
+                    <a href="https://www.facebook.com/dquynhs09" target="_blank">
+                        <i class="fab fa-facebook-f me-1"></i> Đan Quỳnh
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>© SE1902 - Group 04</p>
+        </footer>
+    </body>
+</html>

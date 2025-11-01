@@ -1,0 +1,56 @@
+body {
+    background-color: #121212;
+    color: black;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+
+}
+
+.suggest-sign-in {
+    color: white;
+    text-align: left;
+}
+
+.caption {
+    font-size: 30px;
+    font-weight: bolder;
+    text-align: center;
+    color: white;
+}
+
+.logo {
+    text-align: center;
+}
+
+a img {
+
+    width: 30%;
+}
+
+.form-login {
+    width: 100%;
+    max-width: 330px;
+    padding: 15px;
+    margin: auto;
+}
+
+.form-login .checkbox {
+    font-weight: 400;
+}
+
+.form-login .form-floating:focus-within {
+    z-index: 2;
+}
+
+.form-silogingnin input[type="email"] {
+    margin-bottom: -1px;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+.form-login input[type="password"] {
+    margin-bottom: 10px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+}
